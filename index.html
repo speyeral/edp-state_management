@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enrollment Form</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <div>
+        <form id="studentForm">
+            <div>
+                <!-- Student type -->
+                <label>Student Type *</label>
+                <select id="studentType">
+                    <option value="" disabled selected>-- Select Student Type --</option>
+                    <option value="new">New Student</option>
+                    <option value="transferee">Tranferee</option>
+                </select>
+
+                <!-- Religion -->
+                <label>Religion *</label>
+                <select id="religion">
+                    <option value="" disabled selected>-- Select Religion --</option>
+                    <option value="romCa">Roman Catholic</option>
+                    <option value="chris">Christianity</option>
+                    <option value="isla">Islam</option>
+                    <option value="hindu">Hinduism</option>
+                    <option value="juda">Judaism</option>
+                    <option value="athe">Atheism</option>
+                    <option value="agno">Agnosticism</option>
+                    <option value="otherRel">Others</option>
+                    
+                </select>
+
+                <!-- Civil Status -->
+                <label>Civil Status *</label>
+                <select id="civil">
+                    <option value="" disabled selected>-- Select Civil Status --</option>
+                    <option value="sing">Single</option>
+                    <option value="mar">Married</option>
+                    <option value="wido">Widowed</option>
+                    <option value="sepa">Separated</option>
+                    <option value="annu">Annulled</option>
+                    <option value="divo">Divorced</option>
+                </select>
+            </div>
+            
+            <div>
+                <!-- First Name, Middle Name, Last Name -->
+                <label>First Name *</label>
+                <input type="text" id="fName"/>
+                <label>Middle Name</label>
+                <input type="text" id="mName" placeholder="Leave blank if none"/>
+                <label>Last Name *</label>
+                <input type="text" id="lName"/>
+            </div>
+            
+
+            <div>
+                <!-- Suffix, Contact, Birthday -->
+                <label>Suffix</label>        
+                <input type="text" id="suffix" placeholder="Jr., Sr., I, I, etc. (Leave blank if none)"/>
+                <label>Contact *</label>
+                <input type="text" id="contact" placeholder="e.g. 09273992923"/>
+                <label>Birthday *</label>
+                <input type="date" id="bDay" placeholder="MM-DD-YYYY"/>
+            </div>
+            
+
+            <div>
+                <!-- Sex -->
+                <label>Sex *</label>
+                <select id="sex">
+                    <option value="" disabled selected>-- Select Sex --</option>
+                    <option value="male">Male</option>
+                    <option value="female">Female</option>
+                </select>
+
+                <!-- Email, Nationality -->
+                <label>Email Address *</label>
+                <input type="email" id="email"/>
+                <label>Nationality *</label>
+                <input type="text" id="nationality"/>
+            </div>
+            
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    
+</body>
+</html>

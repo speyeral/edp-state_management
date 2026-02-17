@@ -1,0 +1,48 @@
+/* Main Container (The 4 Rows) */
+#studentForm {
+    display: flex;
+    flex-direction: column; /* Stacks 4 DIVs vertically */
+    gap: 40px;              /* Space between 4 major rows */
+    max-width: 1000px;
+    margin: 40px auto;
+    font-family: sans-serif;
+}
+
+/* DIV Row (3 Columns) */
+#studentForm > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    grid-template-rows: auto auto; 
+    column-gap: 20px;
+    row-gap: 5px; 
+}
+
+/*force all labels to the top internal row and inputs to the bottom internal row */
+#studentForm label {
+    grid-row: 1; /* Force all labels to the first row of the grid */
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+#studentForm input, 
+#studentForm select {
+    grid-row: 2; /* Force all inputs/selects to the second row of the grid */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/*Submit Button */
+button {
+    margin-top: 20px;
+    padding: 12px 40px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    width: fit-content;
+}
